@@ -4,7 +4,8 @@ Práctica correspondiente a la Unidad 3 de la materia de Métodos Numéricos del
 
 * **Docente:** Víctor Hugo Vásquez Herrera
 * **Carrera:** Ingeniería en Sistemas Computacionales
-
+* **Alumno:** Luis Antonio Zárate Romero
+  
 ## Estructura modular del proyecto
 El código fue diseñado bajo el principio de reutilización de software y modularidad, dividido en las siguientes clases:
 
